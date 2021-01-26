@@ -68,5 +68,13 @@ These walkthroughs should include*
 ![Game](https://github.com/hakeel-khan/App-06-Intelli-J/blob/main/images/Winning%20the%20game.JPG)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Game allows the user to pick up the items as many times he would like.
+2. Include a map 
+3. With the help feature change that instead of the game description
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+-The game can be improved by adding a map which the user knows where he is and can choose where to go.
+-Allowing the user to only pick up the item once and not repeatedly.
+-Including number amount of moves the user can make which can allow them to lose the game.
+-Allowing the user to interact with the items for example, the water bottle can increase the moves he has left.
+-Adding more rooms and items making the game more interesting.
