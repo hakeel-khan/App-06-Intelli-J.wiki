@@ -32,9 +32,27 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | North from outside university  | "Go north" from outside | You are outside in the car park. | reached outside carpark | no comment |    
+| 02 | East from outside university | "Go east" from outside| You are in a lecture theatre. | reached at the theatre | gives you an option to pick up the popcorn |  
+| 03 | East from carpark | "Go East" from carpark | exit message | "there is no door" | no comment |   
+| 04 | Pick up popcorn from theatre | "Pick popcorn" from theatre | energy increased | "your score is:1" | no comment | 
+| 05 | South from carpark | "Go South" from carpark | you are outside the university | reached the university | no comment |  
+| 06 | Wrong text "west" from outside university | "west" from outside university | wrong direction | "I don't what you mean" | no comment |  
+| 07 | Picking up extra item "pick popcorn" | "Pick popcorn" from theatre  | Cannot pick item again | popcorn was added to your inventory | did not pick up item |  
+| 08 | West from theatre | "Go west" from theatre | you are in the campus pub | you are at the campus pub | no comment |  
+| 09 | North from campus pub | "Go North" from campus pub | you are at the gym | you are at the gym | no comment |  
+| 10 | pick up water-bottle from Gym | "pick water-bottle" from valley | picked up the water bottle | "water-bottle was added to your inventory" | no comment |  
+| 11 | Wrong picking up text water bottle from gym | "pick water bottle" from gym | Invalid item | "there is no item in this room" | no comment |  
+| 12 | South from gym | "Go south" from gym | you are in the campus pub | you are in the campus pub | no comment |  
+| 13 | South from campus pub | "Go South" from campus pub | you are at café | you are at the café | you can pick up the keys|  
+| 14 | pick up keys from café | "pick keys" from café | picked up the keys | "keys was added to your inventory" | no comment |  
+| 15 | Wrong picking up text keys from café | "pick up keys" from café | Invalid item | "there is no item in this room" | no comment |   
+| 16 | East from café | "Go East" from Café| you are at the computing lab| you are in a computing lab | no comment|
+| 17 | East from computing lab | "Go East" from computing lab| you are at the computing admin office| you are at the computing admin office | no comment| 
+| 18 | South from computing admin office | "Go South" from computing admin office | you are at the computing admin office | you are at the basement | no comment |  
+| 19 | Wrong picking up text treasure from basement | "pick treasure" from basement | Invalid item | "there is no item in this room" | no comment | 
+| 20 | pick up treasure from basement | "pick treasure" from basement | picked up the treasure | "Congratulations Hakeel, you won the game" | no comment |  
+    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
