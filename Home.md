@@ -64,7 +64,8 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+(https://github.com/hakeel-khan/App-06-Intelli-J/blob/main/images/Snip.JPG)
+(https://github.com/hakeel-khan/App-06-Intelli-J/blob/main/images/Winning%20the%20game.JPG)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
