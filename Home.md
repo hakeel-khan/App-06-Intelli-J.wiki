@@ -73,8 +73,8 @@ These walkthroughs should include*
 3. With the help feature change that instead of the game description
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
--The game can be improved by adding a map which the user knows where he is and can choose where to go.
--Allowing the user to only pick up the item once and not repeatedly.
--Including number amount of moves the user can make which can allow them to lose the game.
--Allowing the user to interact with the items for example, the water bottle can increase the moves he has left.
--Adding more rooms and items making the game more interesting.
+1.The game can be improved by adding a map which the user knows where he is and can choose where to go.
+2.Allowing the user to only pick up the item once and not repeatedly.
+3.Including number amount of moves the user can make which can allow them to lose the game.
+4.Allowing the user to interact with the items for example, the water bottle can increase the moves he has left.
+5.Adding more rooms and items making the game more interesting.
